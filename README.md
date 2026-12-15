@@ -7,7 +7,7 @@ and a TF-IDF baseline.
 ![tests](https://github.com/Mary-Vadi/nlp-toolkit/actions/workflows/tests.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
-
+ 
 | Notebook | Contents | |
 |---|---|---|
 | `01_text_cleaning.ipynb` | Individual cleaning functions and the three presets | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mary-Vadi/nlp-toolkit/blob/main/notebooks/01_text_cleaning.ipynb) |
